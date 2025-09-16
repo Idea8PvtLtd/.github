@@ -1,4 +1,4 @@
-# 💡 Idea8-Pvt-Ltd
+# 💡 Idea8 (Pvt) Ltd
 
 **We create your imagination real!**
 
