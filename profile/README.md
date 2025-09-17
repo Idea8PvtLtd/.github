@@ -2,7 +2,7 @@
 
 **We create your imagination real!**
 
-Welcome to Idea8-Pvt-Ltd—where creativity meets engineering! We blend design, development, and innovation to turn imagination into real, impactful tech products.
+Welcome to Idea8 (Pvt) Ltd — where creativity meets engineering! We blend design, development, and innovation to turn imagination into real, impactful tech products.
 
 ---
 
